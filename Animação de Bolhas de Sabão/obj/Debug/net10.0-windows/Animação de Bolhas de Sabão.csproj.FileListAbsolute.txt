@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Animação de Bolhas de Sabão\bin\Debug\net10.0-windows\Animação de Bolhas de Sabão.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Animação de Bolhas de Sabão\bin\Debug\net10.0-windows\Animação de Bolhas de Sabão.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Animação de Bolhas de Sabão\bin\Debug\net10.0-windows\Animação de Bolhas de Sabão.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Animação de Bolhas de Sabão\bin\Debug\net10.0-windows\Animação de Bolhas de Sabão.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Animação de Bolhas de Sabão\bin\Debug\net10.0-windows\Animação de Bolhas de Sabão.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Animação de Bolhas de Sabão\obj\Debug\net10.0-windows\Animação de Bolhas de Sabão.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Animação de Bolhas de Sabão\obj\Debug\net10.0-windows\Animação de Bolhas de Sabão.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Animação de Bolhas de Sabão\obj\Debug\net10.0-windows\Animação de Bolhas de Sabão.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Animação de Bolhas de Sabão\obj\Debug\net10.0-windows\Animação de Bolhas de Sabão.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Animação de Bolhas de Sabão\obj\Debug\net10.0-windows\Animação de Bolhas de Sabão.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Animação de Bolhas de Sabão\obj\Debug\net10.0-windows\refint\Animação de Bolhas de Sabão.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Animação de Bolhas de Sabão\obj\Debug\net10.0-windows\Animação de Bolhas de Sabão.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Animação de Bolhas de Sabão\obj\Debug\net10.0-windows\Animação de Bolhas de Sabão.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Animação de Bolhas de Sabão\obj\Debug\net10.0-windows\ref\Animação de Bolhas de Sabão.dll
